@@ -1,5 +1,52 @@
-body {
-  font-family: Arial;
-  background-color: #f4f4f4;
-  text-align: center;
+body{
+background-color: #F8F5FF;
+font-family: Arial, sans-serif;
+padding: 20px;
+margin: 0;
 }
+
+h1{
+    color: #282846;
+    font-size: 38px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+div{
+    background-color: #FFFFFF;
+    width: 450px;
+    padding: 25px;
+    margin: 25px auto;
+    border: 2px solid #D8CFF5;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+    margin-top: 40px;
+}
+
+div h1{
+    background-color: #E9E2FF;
+    color: #5E548E;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+div p{
+    background-color: #F8F5FF;
+    color: #000000;
+    padding: 10px;
+    border-radius: 4px;
+    border:  none;
+}
+div i{
+    color: #000000;
+    font-style: italic;
+    font-size: 17px;
+}
+
+
+span{
+    color:#170099;
+    font-weight: bold;
+}
+
+

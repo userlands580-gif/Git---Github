@@ -1,52 +1,48 @@
 body{
-background-color: #F8F5FF;
-font-family: Arial, sans-serif;
-padding: 20px;
-margin: 0;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
 }
-
 h1{
-    color: #282846;
-    font-size: 38px;
-    margin-bottom: 20px;
-    text-align: center;
+    color: rgb(0, 157, 255);
 }
-
-div{
-    background-color: #FFFFFF;
-    width: 450px;
-    padding: 25px;
-    margin: 25px auto;
-    border: 2px solid #D8CFF5;
-    border-radius: 16px;
-    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
-    margin-top: 40px;
+p{
+    font-size: 18px;
 }
-
-div h1{
-    background-color: #E9E2FF;
-    color: #5E548E;
-    padding: 12px;
-    border-radius: 8px;
+img{
+    font-size: 20px;
 }
-
-div p{
-    background-color: #F8F5FF;
-    color: #000000;
-    padding: 10px;
-    border-radius: 4px;
-    border:  none;
+button{
+    background-color: rgb(211, 163, 86);
+    color: white;
+    padding: 10px 20px;
 }
-div i{
-    color: #000000;
-    font-style: italic;
-    font-size: 17px;
-}
-
-
-span{
-    color:#170099;
+.title{
+    color: rgba(144, 61, 172, 0.97);
     font-weight: bold;
 }
-
-
+.btn{
+    background-color:  rgb(211, 163, 86);
+    color: white;
+    padding: 10px 20px; 
+}
+#mainheading{
+    color: brown;
+    font-size: 2rem;
+}
+#herosection{
+    background-color: rgb(99, 229, 234);
+    font-size: 2rem;
+}
+*{
+    margin: 0px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+h1,h2,.title {
+   font-family: Arial, Helvetica, sans-serif;
+   color: darkcyan;
+}
+.btn,.link{
+    cursor: pointer;
+}

@@ -4,129 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forms</title>
-    <style>
-        form {
-            margin: 30px;
-        }
-
-        label {
-            display: inline-block;
-            width: 120px;
-            margin-bottom: 15px;
-        }
-
-        input,
-        select {
-            padding: 5px;
-        }
-    </style>
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-     <header>
-        <h1>Welcome to Coding The Future (CTF)</h1>
-    </header>
+    <!-- Element Selector starts here -->
+    <h1>My CSS Assignment</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione itaque doloremque corrupti incidunt eos
+        obcaecati earum asperiores a sapiente enim cupiditate est quam ex voluptatem cum quidem, modi quae aperiam.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati quos assumenda nam quas sequi et laboriosam,
+        vero reiciendis accusamus rem doloremque animi! Sunt, odit velit ipsum expedita distinctio animi nulla.</p>
+    <img src="3DObjects/download.jpg" alt="Beautiful White Flowers" width="148px" height="148px">
+    <br>
+    <button>Shop Now</button>
+    <button>See More</button>
 
-    <form action="submit" method="POST">
-        <h2 style="text-align: center;">Student Registration Portal</h2>
+<!-- Class Selector starts here -->
+    <h1 class="title">My Personal Website</h1>
+<h2 class="title">Welcome to My Web Page </h2>
+<button class="btn">Shop Now</button>
+    <button class="btn">See More</button>
 
-        <label for="sname">Student Name:</label>
-        <input type="sname" name="sname" id="sname" placeholder="Enter Your Name" required><br><br>
+<!-- Id Selector starts here -->
+<h1 id="main heading">About Our Web Page</h1>
+<div id="hero section">Featured Content Here</div>
 
-        <label for="fname">Father's Name:</label>
-        <input type="fname" name="fname" id="fname" placeholder="Enter Your Father's Name"><br><br>
+<!-- Universal & Group Selector starts here -->
+<h1>Our Services</h1>
+<button>Contact Us</button>
 
-        <label for="email">Email Address:</label>
-        <input type="student-email" name="student-email" id="student-email" placeholder="Enter Your Email Address" required><br><br>
 
-        <label>Gender:</label>
-        <input type="radio" name="gender" id="male" value="Male" required>
-        <label for="male" style="width:auto;">Male</label>
 
-        <input type="radio" name="gender" id="female" value="Female" required>
-        <label for="female" style="width:auto;">Female</label><br><br>
 
-        <label for="dob">Date Of Birth:</label>
-        <input type="date" name="dob" id="dob" required><br><br>
 
-        <label for="phone">Phone Number:</label>
-        <input type="student-phone" name="student-phone\" id="phone" placeholder="Enter Your Phone Number" required><br><br>
 
-        <button type="reset">Reset</button>
-        <button type="submit">Submit</button>
-    </form>
-    <form action="#" method="POST">
-        <h2 style="text-align: center;">Account Login</h2>
-
-        <label for="username">Username:</label>
-        <input type="text" name="username" id="username" placeholder="Enter Username" required> <br><br>
-
-        <label for="email">Email Address:</label>
-        <input type="login-email" name="login-email" id="login-email" placeholder="Enter Your Email Address" required> <br><br>
-
-        <label for="password">Password:</label>
-        <input type="password" name="password" id="password" placeholder="Enter Your Password" required> <br><br>
-
-        <button type="reset">Reset</button>
-        <button type="submit">Login</button>
-
-    </form>
-    <form action="#" method="POST">
-        <h2 style="text-align: center;">Contact Us</h2>
-
-        <label for="name">Name:</label>
-        <input type="text" name="name" id="name" placeholder="Enter Your Name" required> <br><br>
-
-        <label for="email">Email Address:</label>
-        <input type="contact-email" name="contact-email" id="contact-email" placeholder="Enter Your Email Address" required> <br><br>
-
-        <label for="message" style="display:inline-block; vertical-align:top;">Message:</label>
-        <textarea name="message" id="message" rows="5" cols="30" placeholder="Enter Your Message" required></textarea>
-        <br><br>
-
-        <button type="reset">Reset</button>
-        <button type="submit">Send Message</button>
-
-    </form>
-    <form action="#" method="POST">
-        <h2 style="text-align: center;">Career Application Form</h2>
-
-        <label for="name">Full Name:</label>
-        <input type="text" name="name" id="name" placeholder="Enter Your Full Name" required> <br><br>
-
-        <label for="email">Email Address:</label>
-        <input type="career-email" name="career-email" id="career-email" placeholder="Enter Your Email" required> <br><br>
-
-        <label for="phone">Phone Number:</label>
-        <input type="tel" name="phone" id="phone" placeholder="Enter Your Phone Number" required> <br><br>
-
-        <label for="position">Position Applied For:</label>
-        <select id="position" name="position" required>
-            <option value="">Select Position</option>
-            <option>HTML Developer</option>
-            <option>CSS Developer</option>
-            <option>JavaScript Developer</option>
-        </select> <br><br>
-
-        <label for="experience">Work Experience:</label>
-        <select name="experience" id="experience">
-            <option>Fresher</option>
-            <option>1 Year</option>
-            <option>2 Years</option>
-            <option>3+ Years</option>
-        </select> <br><br>
-
-        <label for="resume">Upload Resume:</label>
-        <input type="file" name="resume" id="resume" accept=".pdf,.doc,.docx" required> <br><br>
-
-        <button type="reset">Reset</button>
-        <Button type="submit">Apply Now</Button>
-
-    </form>
-
-    <footer>
-        <p>&copy; 2026 Coding The Future (CTF). All Rights Reserved.</p>
-    </footer>
 </body>
+
 </html>
